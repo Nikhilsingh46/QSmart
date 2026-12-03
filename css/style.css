@@ -6,3 +6,20 @@
 body{
     background-color: #102541;
 }
+
+/*  header */
+.navbar{
+    height: 72px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.logo{
+    font-size: 50px;
+    color: aquamarine;
+}
+
+.main{
+    height: 90vh;
+    color: white;
+}
